@@ -40,8 +40,22 @@ def orientation_error(R_target: np.ndarray, R_current: np.ndarray) -> np.ndarray
              return theta * u
        - otherwise: return theta / (2 sin(theta)) * vee(R)
     """
-    # TODO
-    raise NotImplementedError
+    R = R_target @ R_current.T
+    # clip guards against 1.0000000002 from round-off -> arccos -> nan
+    theta = float(np.arccos(np.clip((np.trace(R) - 1.0) / 2.0, -1.0, 1.0)))
+
+    if theta < 1e-7:
+        # sin(theta) ~ theta, so theta/(2 sin theta) -> 1/2
+        return 0.5 * vee(R)
+
+    if np.pi - theta < 1e-4:
+        # near pi: R ~ 2 u u^T - I  =>  B = (R + I)/2 ~ u u^T
+        B = (R + np.eye(3)) / 2.0
+        i = int(np.argmax(np.diag(B)))          # column with largest diagonal
+        u = B[:, i] / np.sqrt(B[i, i])
+        return theta * u
+
+    return (theta / (2.0 * np.sin(theta))) * vee(R)
 
 
 def pose_error(T_target: np.ndarray, T_current: np.ndarray) -> np.ndarray:
@@ -87,18 +101,24 @@ class KinematicChain:
              Z     : (n, 3) unit axis of each ACTIVE joint, in the base frame
         [Step 2, §7b:  T = prod( T_origin_i @ Rot(axis_i, q_i) )]
 
-        Pseudocode:
-            T = I4; k = 0
-            for each joint j in self.joints (fixed ones too):
-                T = T @ j.T_origin
-                if j is not fixed:
-                    record P[k] = T[:3, 3]  and  Z[k] = T[:3, :3] @ j.axis
-                    (record BEFORE applying the rotation — why doesn't it matter? think!)
-                    T = T @ make_transform(axis_angle_to_matrix(j.axis, q[k]), [0, 0, 0])
-                    k += 1
+        Why recording P and Z before applying the joint rotation is fine:
+        a revolute joint rotates ABOUT its own axis, so the joint's position and
+        the axis direction are unchanged by its own rotation. Recording before or
+        after gives the same (P_k, Z_k); "before" is just cheaper.
         """
-        # TODO
-        raise NotImplementedError
+        T = np.eye(4)
+        P = np.zeros((self.n, 3))
+        Z = np.zeros((self.n, 3))
+        k = 0
+        for j in self.joints:
+            T = T @ j.T_origin
+            if j.type != "fixed":
+                P[k] = T[:3, 3]
+                Z[k] = T[:3, :3] @ j.axis        # j.axis is in the joint frame
+                # apply this joint's rotation (no translation)
+                T = T @ make_transform(axis_angle_to_matrix(j.axis, q[k]), [0, 0, 0])
+                k += 1
+        return T, P, Z
 
     def fk(self, q) -> np.ndarray:
         """(given)"""
@@ -110,8 +130,13 @@ class KinematicChain:
         Column i:  top    = z_i x (p_tip - p_i)
                    bottom = z_i
         """
-        # TODO
-        raise NotImplementedError
+        T_tip, P, Z = self.fk_with_axes(q)
+        p_tip = T_tip[:3, 3]
+        J = np.zeros((6, self.n))
+        for i in range(self.n):
+            J[:3, i] = np.cross(Z[i], p_tip - P[i])
+            J[3:, i] = Z[i]
+        return J
 
     def numerical_jacobian(self, q, h: float = 1e-6) -> np.ndarray:
         """(given) Finite-difference Jacobian, used only to TEST your jacobian().
@@ -128,8 +153,9 @@ class KinematicChain:
     def manipulability(self, q) -> float:
         """Yoshikawa manipulability  w = sqrt(det(J J^T)).       [Step 2, §8c]
         Guard against tiny negative determinants from round-off (use max(det, 0))."""
-        # TODO
-        raise NotImplementedError
+        J = self.jacobian(q)
+        det = float(np.linalg.det(J @ J.T))
+        return float(np.sqrt(max(det, 0.0)))
 
     # -- inverse kinematics ---------------------------------------------------
     def ik_dls(self, T_target, q0, max_iters=200, lam=0.05,
@@ -147,8 +173,26 @@ class KinematicChain:
                 q  = clip(q + dq, lower, upper)
             return q, False, max_iters
         """
-        # TODO
-        raise NotImplementedError
+        q = np.clip(np.asarray(q0, dtype=float), self.lower, self.upper)
+        I6 = np.eye(6)
+        for it in range(max_iters):
+            e = pose_error(T_target, self.fk(q))
+            if np.linalg.norm(e[:3]) < pos_tol and np.linalg.norm(e[3:]) < rot_tol:
+                return q, True, it
+
+            J = self.jacobian(q)
+            # dq = J^T (J J^T + lam^2 I)^-1 e   ->  solve A x = e, then dq = J^T x
+            A = J @ J.T + (lam ** 2) * I6
+            x = np.linalg.solve(A, e)               # never np.linalg.inv
+            dq = J.T @ x
+
+            step = np.linalg.norm(dq)
+            if step > max_step:
+                dq *= max_step / step               # scale down, keep direction
+
+            q = np.clip(q + dq, self.lower, self.upper)
+
+        return q, False, max_iters
 
     def random_q(self, rng, span: float = np.pi) -> np.ndarray:
         """(given) Random configuration inside the limits, each joint within ±span."""
