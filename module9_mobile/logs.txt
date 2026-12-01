@@ -1,0 +1,166 @@
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 -m pytest test_mobile.py -k "se2 or cov" -v
+================================================= test session starts ==================================================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/soham/manipulation-mastery/module9_mobile
+plugins: ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, colcon-core-0.21.3, typeguard-4.1.5, cov-4.1.0
+collected 16 items / 13 deselected / 3 selected
+
+test_mobile.py::test_se2_and_frame_chain PASSED                                                                  [ 33%]
+test_mobile.py::test_tool_error_cov_lever_arm PASSED                                                             [ 66%]
+test_mobile.py::test_estimate_tote[pose2] PASSED                                                                 [100%]
+
+=========================================== 3 passed, 13 deselected in 0.31s ===========================================
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 calibrate_wrist.py
+16 poses (4 held out); pairs angle-consistent: 66/66; conditioning 2.66
+marker scatter over ALL poses (should be ~ noise): median 2.31 mm, max 3.80 mm
+
+--- the truth (simulation only) ---
+mount error hidden: 4.0 mm, 1.50 deg
+calibration error : 1.30 mm, 0.187 deg
+wrote wrist_calibration.json
+soham@soham:~/manipulation-mastery/module9_mobile$ held out
+Command 'held' not found, did you mean:
+  command 'helm' from snap helm (4.3.2)
+  command 'hell' from snap hell (1.0)
+  command 'veld' from snap veld (2.0.2)
+  command 'head' from deb coreutils (9.4-3ubuntu6.2)
+  command 'meld' from deb meld (3.22.0-2)
+See 'snap info <snapname>' for additional versions.
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 calibrate_wrist.py --wrong-order   # Module 5's eye-to-hand pairs
+16 poses (4 held out); pairs angle-consistent: 66/66; conditioning 2.66
+marker scatter over ALL poses (should be ~ noise): median 272.33 mm, max 487.64 mm
+
+--- the truth (simulation only) ---
+mount error hidden: 4.0 mm, 1.50 deg
+calibration error : 784.55 mm, 57.689 deg
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 reach.py build
+reach map (35, 41) in 506 s -> reach_map.npz
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 reach.py park
+Traceback (most recent call last):
+  File "/home/soham/manipulation-mastery/module9_mobile/reach.py", line 105, in <module>
+    main()
+  File "/home/soham/manipulation-mastery/module9_mobile/reach.py", line 94, in main
+    ds, nom, exp = robust_park(xs, ys, R, (args.sigma_xy, args.sigma_xy, np.radians(args.sigma_deg)))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soham/manipulation-mastery/module9_mobile/reach.py", line 80, in robust_park
+    raise NotImplementedError("TODO 8")
+NotImplementedError: TODO 8
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 reach.py park
+  d = 0.40 m   S nominal 0.157   E[S] with parking noise 0.166
+  d = 0.45 m   S nominal 0.233   E[S] with parking noise 0.243
+  d = 0.50 m   S nominal 0.322   E[S] with parking noise 0.334
+  d = 0.55 m   S nominal 0.423   E[S] with parking noise 0.435
+  d = 0.60 m   S nominal 0.530   E[S] with parking noise 0.542
+  d = 0.65 m   S nominal 0.640   E[S] with parking noise 0.652
+  d = 0.70 m   S nominal 0.749   E[S] with parking noise 0.750
+  d = 0.75 m   S nominal 0.562   E[S] with parking noise 0.517
+  d = 0.80 m   S nominal 0.000   E[S] with parking noise 0.018
+  d = 0.85 m   S nominal 0.000   E[S] with parking noise 0.000
+  d = 0.90 m   S nominal 0.000   E[S] with parking noise 0.000
+  d = 0.95 m   S nominal 0.000   E[S] with parking noise 0.000
+best nominal d = 0.71 m (S = 0.800);  best ROBUST d = 0.71 m (E[S] = 0.755)
+every tote target reachable for d in [0.40, 0.79] m
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 reach.py park --sigma-xy 0.05 --sigma-deg 3
+  d = 0.40 m   S nominal 0.157   E[S] with parking noise 0.176
+  d = 0.45 m   S nominal 0.233   E[S] with parking noise 0.253
+  d = 0.50 m   S nominal 0.322   E[S] with parking noise 0.342
+  d = 0.55 m   S nominal 0.423   E[S] with parking noise 0.440
+  d = 0.60 m   S nominal 0.530   E[S] with parking noise 0.541
+  d = 0.65 m   S nominal 0.640   E[S] with parking noise 0.626
+  d = 0.70 m   S nominal 0.749   E[S] with parking noise 0.593
+  d = 0.75 m   S nominal 0.562   E[S] with parking noise 0.379
+  d = 0.80 m   S nominal 0.000   E[S] with parking noise 0.144
+  d = 0.85 m   S nominal 0.000   E[S] with parking noise 0.018
+  d = 0.90 m   S nominal 0.000   E[S] with parking noise 0.003
+  d = 0.95 m   S nominal 0.000   E[S] with parking noise 0.000
+best nominal d = 0.71 m (S = 0.800);  best ROBUST d = 0.66 m (E[S] = 0.633)
+every tote target reachable for d in [0.40, 0.79] m
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 -m pytest test_mobile.py -k tote -v
+================================================= test session starts ==================================================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/soham/manipulation-mastery/module9_mobile
+plugins: ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, colcon-core-0.21.3, typeguard-4.1.5, cov-4.1.0
+collected 16 items / 12 deselected / 4 selected
+
+test_mobile.py::test_estimate_tote[pose0] PASSED                                                                 [ 25%]
+test_mobile.py::test_estimate_tote[pose1] PASSED                                                                 [ 50%]
+test_mobile.py::test_estimate_tote[pose2] PASSED                                                                 [ 75%]
+test_mobile.py::test_estimate_tote_none_without_rim PASSED                                                       [100%]
+
+=========================================== 4 passed, 12 deselected in 0.43s ===========================================
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 -m pytest test_mobile.py -k tote -v
+for m in map look-raw look; do python3 station_sim.py --mode $m --trials 30; done
+================================================= test session starts ==================================================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/soham/manipulation-mastery/module9_mobile
+plugins: ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, colcon-core-0.21.3, typeguard-4.1.5, cov-4.1.0
+collected 16 items / 12 deselected / 4 selected
+
+test_mobile.py::test_estimate_tote[pose0] PASSED                                                                 [ 25%]
+test_mobile.py::test_estimate_tote[pose1] PASSED                                                                 [ 50%]
+test_mobile.py::test_estimate_tote[pose2] PASSED                                                                 [ 75%]
+test_mobile.py::test_estimate_tote_none_without_rim PASSED                                                       [100%]
+
+=========================================== 4 passed, 12 deselected in 0.31s ===========================================
+mode map: 30 parks, sigma 1.5 cm / 1.0 deg, tote 0.68 m ahead, 90 items, 90 detections
+  items with a GOOD jaw grasp  : 6/90 (7%)
+  items with jaw OR suction    : 43/90 (48%)
+mode look-raw: 30 parks, sigma 1.5 cm / 1.0 deg, tote 0.68 m ahead, 90 items, 127 detections
+  items with a GOOD jaw grasp  : 81/90 (90%)
+  items with jaw OR suction    : 90/90 (100%)
+mode look: 30 parks, sigma 1.5 cm / 1.0 deg, tote 0.68 m ahead, 90 items, 90 detections
+  items with a GOOD jaw grasp  : 86/90 (96%)
+  items with jaw OR suction    : 90/90 (100%)
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 -m pytest test_mobile.py -k "dock or tip" -v
+================================================= test session starts ==================================================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/soham/manipulation-mastery/module9_mobile
+plugins: ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, launch-testing-3.4.13, ament-lint-0.17.5, launch-testing-ros-0.26.13, ament-flake8-0.17.5, colcon-core-0.21.3, typeguard-4.1.5, cov-4.1.0
+collected 16 items / 11 deselected / 5 selected
+
+test_mobile.py::test_dock_control_converges[start0] PASSED                                                       [ 20%]
+test_mobile.py::test_dock_control_converges[start1] PASSED                                                       [ 40%]
+test_mobile.py::test_dock_control_converges[start2] PASSED                                                       [ 60%]
+test_mobile.py::test_dock_control_limits PASSED                                                                  [ 80%]
+test_mobile.py::test_tip_over PASSED                                                                             [100%]
+
+=========================================== 5 passed, 11 deselected in 0.64s ===========================================
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 -c "from mobile import *; xc=com_x([2.4,20.6],[0,0.15]); print(xc, max_decel(xc,0.15,0.323))"
+0.13434782608695653 0.47538026652308485
+soham@soham:~/manipulation-mastery/module9_mobile$ python3 run_mission.py --capacity 5
+  t=    0.0 s  PlanTrip           SUCCESS
+  t=    3.0 s  Stow               SUCCESS
+  t=    5.1 s  NavigateTo(tote)   SUCCESS
+  t=   15.2 s  Dock               SUCCESS
+  t=   18.2 s  Look               SUCCESS
+  t=   23.2 s  Holding?           SUCCESS
+  t=   23.2 s  Holding?           SUCCESS
+  t=   27.7 s  MarkPicked         SUCCESS
+  t=   36.3 s  MarkPicked         SUCCESS
+  t=   44.9 s  MarkPicked         SUCCESS
+  t=   53.5 s  MarkPicked         SUCCESS
+  t=   62.1 s  MarkPicked         SUCCESS
+  t=   65.2 s  Stow               SUCCESS
+  t=  100.6 s  NavigateTo(drop)   SUCCESS
+  t=  110.7 s  Dock               SUCCESS
+  t=  130.8 s  Unload             SUCCESS
+
+mission SUCCESS: 5 items delivered in 130.8 s over 1 trips (10 m) -> 26.2 s per item; shortages none; delivered == drop station: True
+soham@soham:~/manipulation-mastery/module9_mobile$ for c in 1 2 5; do python3 run_mission.py --capacity $c --runs 20; done
+python3 run_mission.py --capacity 5 --faults realistic --nav-fail 0.05 --dock-fail 0.05 --runs 50
+capacity 1, 10 m at 0.3 m/s, faults 'none', nav_fail 0.0, dock_fail 0.0: 20 missions
+  outcomes : {'SUCCESS': 20}, delivered == drop station in 20/20
+  per item : mean 107.1 s, trips per mission 5.0
+capacity 2, 10 m at 0.3 m/s, faults 'none', nav_fail 0.0, dock_fail 0.0: 20 missions
+  outcomes : {'SUCCESS': 20}, delivered == drop station in 20/20
+  per item : mean 66.8 s, trips per mission 3.0
+capacity 5, 10 m at 0.3 m/s, faults 'none', nav_fail 0.0, dock_fail 0.0: 20 missions
+  outcomes : {'SUCCESS': 20}, delivered == drop station in 20/20
+  per item : mean 26.2 s, trips per mission 1.0
+capacity 5, 10 m at 0.3 m/s, faults 'realistic', nav_fail 0.05, dock_fail 0.05: 50 missions
+  outcomes : {'SUCCESS': 50}, delivered == drop station in 50/50
+  per item : mean 30.0 s, trips per mission 1.0

@@ -1,3 +1,31 @@
+# ---- Python ---------------------------------------------------------------------------
 __pycache__/
+*.py[cod]
 .pytest_cache/
-*.csv
+
+# ---- ROS 2 / colcon build output (rebuild with: cd ros2_ws && colcon build) ----------------
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Root shortcut to module2_control/quintic_goal_controller (an absolute symlink, only valid on my machine)
+/quintic_goal_controller
+
+# ---- Editor / OS ------------------------------------------------------------------------
+.vscode/
+*:Zone.Identifier
+*Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# ---- Media ------------------------------------------------------------------------------
+# docs/videos/*.mp4 ARE tracked: each was compressed below 10 MB before committing.
+
+# ---- Run output that is regenerated on every run ----------------------------------------
+# station_pick.py overwrites these each run; check_station_debug.py reads them.
+module9_mobile/station_debug/
+# scratch file for the "uncalibrated mount" experiment (one-liner in README §13)
+module9_mobile/wrist_nominal.json
+
+# Kept on purpose (the README's tables are built from them):
+#   *.csv, capstone/*.jsonl, *calibration.json, samples / reach_map .npz, module plots *.png

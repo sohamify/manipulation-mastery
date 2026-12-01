@@ -1,0 +1,5 @@
+[
+  {"id": "order-1", "bin": "A", "items": {"red_box": 2, "blue_cylinder": 1}},
+  {"id": "order-2", "bin": "B", "items": {"red_box": 2, "blue_cylinder": 1}},
+  {"id": "order-3", "bin": "A", "items": {"blue_cylinder": 1}}
+]

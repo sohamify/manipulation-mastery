@@ -1,0 +1,1112 @@
+[INFO] [launch]: All log files can be found below /home/soham/.ros/log/2026-12-01-07-47-19-247378-soham-18810
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ros2-1]: process started with pid [18814]
+[INFO] [python3-2]: process started with pid [18815]
+[ros2-1] [INFO] [launch]: All log files can be found below /home/soham/.ros/log/2026-12-01-07-47-20-022402-soham-18814
+[ros2-1] [INFO] [launch]: Default logging verbosity is set to INFO
+[ros2-1] [INFO] [robot_state_publisher-1]: process started with pid [18834]
+[ros2-1] [INFO] [spawner-2]: process started with pid [18835]
+[ros2-1] [INFO] [spawner-3]: process started with pid [18836]
+[ros2-1] [INFO] [create-4]: process started with pid [18837]
+[ros2-1] [INFO] [gazebo-5]: process started with pid [18838]
+[ros2-1] [INFO] [parameter_bridge-6]: process started with pid [18839]
+[ros2-1] [robot_state_publisher-1] [INFO] [1796111242.361661220] [robot_state_publisher]: Robot initialized
+[ros2-1] [create-4] [INFO] [1796111242.386861802] [ros_gz_sim]: Requesting list of world names.
+[ros2-1] [parameter_bridge-6] [INFO] [1796111242.551960415] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[ros2-1] [spawner-2] [INFO] [1796111243.368700312] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.15.0[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/share/gz/gz-sim8/worlds/empty.sdf[0m[1;32m].[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [Physics.cc:1004] [0m[1;36mLoaded [[0m[1;36mgz::physics::dartsim::Plugin[0m[1;36m] from library [[0m[1;36m/opt/ros/jazzy/opt/gz_physics_vendor/lib/gz-physics-7/engine-plugins/libgz-physics-dartsim-plugin.so[0m[1;36m][0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Physics[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/empty/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/empty/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/empty/remove[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/empty/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/empty/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/empty/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/empty/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/empty/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/empty/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/empty/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/empty/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/empty/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/empty/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/empty/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/empty/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/empty/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/empty/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/empty/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/empty/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/empty/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/empty/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/empty/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::UserCommands[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ros2-1] [create-4] [INFO] [1796111243.923161468] [ros_gz_sim]: Entity creation successful.
+[ros2-1] [INFO] [create-4]: process has finished cleanly [pid 18837]
+[ros2-1] [gazebo-5] [INFO] [1796111245.388414258] [gz_ros_control]: [gz_ros2_control] Fixed joint ['base_joint'] (Entity='32') is skipped.
+[ros2-1] [gazebo-5] [INFO] [1796111245.393940177] [gz_ros_control]: Loading controller_manager
+[ros2-1] [gazebo-5] [INFO] [1796111245.465438364] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[ros2-1] [gazebo-5] [WARN] [1796111245.465576346] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[ros2-1] [gazebo-5] [INFO] [1796111245.498011351] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[ros2-1] [gazebo-5] [WARN] [1796111245.498253545] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[ros2-1] [gazebo-5] [INFO] [1796111246.206608893] [controller_manager]: Received robot description from topic.
+[ros2-1] [gazebo-5] [INFO] [1796111246.206829632] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[ros2-1] [gazebo-5] [INFO] [1796111246.223884114] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[ros2-1] [gazebo-5] [INFO] [1796111246.224305177] [gz_ros_control]: Loading joint: shoulder_pan_joint
+[ros2-1] [gazebo-5] [INFO] [1796111246.224338717] [gz_ros_control]: 	State:
+[ros2-1] [gazebo-5] [INFO] [1796111246.224409095] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.224829092] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.224912428] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225061771] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225092106] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225103908] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225112816] [gz_ros_control]: 	Command:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225120365] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225141039] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225152317] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225170152] [gz_ros_control]: Loading joint: shoulder_lift_joint
+[ros2-1] [gazebo-5] [INFO] [1796111246.225178795] [gz_ros_control]: 	State:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225193260] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225211325] [gz_ros_control]: 			 found initial value: -1.570000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225235433] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225251294] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225273951] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225299418] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225318769] [gz_ros_control]: 	Command:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225345973] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225366205] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225377841] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225465531] [gz_ros_control]: Loading joint: elbow_joint
+[ros2-1] [gazebo-5] [INFO] [1796111246.225484965] [gz_ros_control]: 	State:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225493441] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225501928] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225511828] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225519699] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225528414] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225538949] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225547416] [gz_ros_control]: 	Command:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225554828] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225567741] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225577788] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225596689] [gz_ros_control]: Loading joint: wrist_1_joint
+[ros2-1] [gazebo-5] [INFO] [1796111246.225605680] [gz_ros_control]: 	State:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225613487] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225620770] [gz_ros_control]: 			 found initial value: -1.570000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225629237] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225636438] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225644814] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225652317] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225660270] [gz_ros_control]: 	Command:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225667168] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225677858] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225892049] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.225929640] [gz_ros_control]: Loading joint: wrist_2_joint
+[ros2-1] [gazebo-5] [INFO] [1796111246.225939632] [gz_ros_control]: 	State:
+[ros2-1] [gazebo-5] [INFO] [1796111246.225947723] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.225955475] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225965256] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.225972447] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.225988886] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.226010276] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.226030591] [gz_ros_control]: 	Command:
+[ros2-1] [gazebo-5] [INFO] [1796111246.226117170] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.226146329] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.226167701] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.226184048] [gz_ros_control]: Loading joint: wrist_3_joint
+[ros2-1] [gazebo-5] [INFO] [1796111246.226192920] [gz_ros_control]: 	State:
+[ros2-1] [gazebo-5] [INFO] [1796111246.226200543] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.226208303] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.226217644] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.226228453] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.226236994] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.226244700] [gz_ros_control]: 			 found initial value: 0.000000
+[ros2-1] [gazebo-5] [INFO] [1796111246.226253067] [gz_ros_control]: 	Command:
+[ros2-1] [gazebo-5] [INFO] [1796111246.226260368] [gz_ros_control]: 		 position
+[ros2-1] [gazebo-5] [INFO] [1796111246.226271012] [gz_ros_control]: 		 velocity
+[ros2-1] [gazebo-5] [INFO] [1796111246.226282566] [gz_ros_control]: 		 effort
+[ros2-1] [gazebo-5] [INFO] [1796111246.227133453] [controller_manager]: Initialize hardware 'ur' 
+[ros2-1] [gazebo-5] [WARN] [1796111246.227310192] [controller_manager.hardware_component.system.ur]: Executor is not available during hardware component initialization for 'ur'. Skipping node creation!
+[ros2-1] [gazebo-5] [INFO] [1796111246.227735204] [controller_manager]: Successful initialization of hardware 'ur'
+[ros2-1] [gazebo-5] [INFO] [1796111246.229576156] [controller_manager]: Activating component 'ur'.
+[ros2-1] [gazebo-5] [INFO] [1796111246.229809597] [resource_manager]: 'configure' hardware 'ur' 
+[ros2-1] [gazebo-5] [INFO] [1796111246.229841833] [gz_ros_control]: System Successfully configured!
+[ros2-1] [gazebo-5] [INFO] [1796111246.229881150] [resource_manager]: Successful 'configure' of hardware 'ur'
+[ros2-1] [gazebo-5] [INFO] [1796111246.230060405] [resource_manager]: 'activate' hardware 'ur' 
+[ros2-1] [gazebo-5] [INFO] [1796111246.230140481] [resource_manager]: Successful 'activate' of hardware 'ur'
+[ros2-1] [gazebo-5] [WARN] [1796111246.230889241] [controller_manager]: Component 'ur' does not have read or write statistics initialized, skipping registration.
+[ros2-1] [gazebo-5] [INFO] [1796111246.230995860] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[ros2-1] [gazebo-5] [INFO] [1796111247.111167016] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[ros2-1] [gazebo-5] [INFO] [1796111247.111420515] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2-1] [gazebo-5] [INFO] [1796111247.132746816] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_simulation_gz/config/ur_controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[ros2-1] [spawner-2] [INFO] [1796111247.187217646] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2-1] [gazebo-5] [INFO] [1796111247.189740037] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[ros2-1] [gazebo-5] [INFO] [1796111247.190532550] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2-1] [gazebo-5] [INFO] [1796111247.228140958] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::SceneBroadcaster[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Contact[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/empty[0m[1;32m/control], [[0m[1;32m/world/empty[0m[1;32m/control/state] and [[0m[1;32m/world/empty[0m[1;32m/playback/control][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mempty[0m[1;32m] initialized with [[0m[1;32m1ms[0m[1;32m] physics profile.[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:627] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m3[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:638] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:638] [0m[1;36mCreating postupdate worker thread ([0m[1;36m1[0m[1;36m)[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SystemManager.cc:80] [0m[1;36mLoaded system [[0m[1;36mgz_ros2_control::GazeboSimROS2ControlPlugin[0m[1;36m] for entity [[0m[1;36m10[0m[1;36m][0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [UserCommands.cc:1093] [0m[1;36mCreated entity [[0m[1;36m10[0m[1;36m] named [[0m[1;36mur[0m[1;36m][0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:365] [0m[1;36mDartsim did not construct the mesh during this SDF construction [0m[1;36mstage. A physics consumer may still attach it later through [0m[1;36mAttachMeshShapeFeature.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:898] [0m[1;36mConstructSdfCollision did not create the geometry element of [0m[1;36mcollision [[0m[1;36mbase_link_inertia_collision[0m[1;36m] at this stage. Mesh and [0m[1;36mheightmap geometry may still be attached later by the physics [0m[1;36mconsumer.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:365] [0m[1;36mDartsim did not construct the mesh during this SDF construction [0m[1;36mstage. A physics consumer may still attach it later through [0m[1;36mAttachMeshShapeFeature.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:898] [0m[1;36mConstructSdfCollision did not create the geometry element of [0m[1;36mcollision [[0m[1;36mshoulder_link_collision[0m[1;36m] at this stage. Mesh and [0m[1;36mheightmap geometry may still be attached later by the physics [0m[1;36mconsumer.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:365] [0m[1;36mDartsim did not construct the mesh during this SDF construction [0m[1;36mstage. A physics consumer may still attach it later through [0m[1;36mAttachMeshShapeFeature.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:898] [0m[1;36mConstructSdfCollision did not create the geometry element of [0m[1;36mcollision [[0m[1;36mupper_arm_link_collision[0m[1;36m] at this stage. Mesh and [0m[1;36mheightmap geometry may still be attached later by the physics [0m[1;36mconsumer.[0m
+[ros2-1] [gazebo-5] [WARN] [1796111247.555328983] [gz_ros_control]:  Desired controller update period (0.002 s) is slower than the gazebo simulation period (0.001 s).
+[ros2-1] [gazebo-5] [INFO] [1796111247.557299152] [controller_manager]: Successfully switched controllers!
+[ros2-1] [spawner-2] [INFO] [1796111247.562783672] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[ros2-1] [INFO] [spawner-2]: process has finished cleanly [pid 18835]
+[ros2-1] [spawner-3] [INFO] [1796111247.855391170] [spawner_scaled_joint_trajectory_controller]: waiting for service /controller_manager/list_controllers to become available...
+[ros2-1] [gazebo-5] [INFO] [1796111248.111933336] [controller_manager]: Loading controller : 'scaled_joint_trajectory_controller' of type 'ur_controllers/ScaledJointTrajectoryController'
+[ros2-1] [gazebo-5] [INFO] [1796111248.112157905] [controller_manager]: Loading controller 'scaled_joint_trajectory_controller'
+[ros2-1] [gazebo-5] [INFO] [1796111248.184065679] [controller_manager]: Controller 'scaled_joint_trajectory_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_simulation_gz/config/ur_controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[ros2-1] [gazebo-5] [INFO] [1796111248.220981374] [scaled_joint_trajectory_controller]: No scaling interface set. This controller will not use speed scaling.
+[ros2-1] [spawner-3] [INFO] [1796111248.257121654] [spawner_scaled_joint_trajectory_controller]: Loaded scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111248.260165944] [controller_manager]: Configuring controller: 'scaled_joint_trajectory_controller'
+[ros2-1] [gazebo-5] [INFO] [1796111248.261269338] [scaled_joint_trajectory_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[ros2-1] [gazebo-5] [INFO] [1796111248.261842756] [scaled_joint_trajectory_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[ros2-1] [gazebo-5] [INFO] [1796111248.262008217] [scaled_joint_trajectory_controller]: Using 'splines' interpolation method.
+[ros2-1] [gazebo-5] [INFO] [1796111248.272279298] [scaled_joint_trajectory_controller]: Action status changes will be monitored at 20.00 Hz.
+[ros2-1] [gazebo-5] [INFO] [1796111248.295716695] [scaled_joint_trajectory_controller]: Setting initial scaling factor to 1.000000
+[ros2-1] [gazebo-5] [INFO] [1796111248.295825287] [scaled_joint_trajectory_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[ros2-1] [gazebo-5] [INFO] [1796111248.302948391] [controller_manager]: Activating controllers: [ scaled_joint_trajectory_controller ]
+[ros2-1] [gazebo-5] [INFO] [1796111248.304364125] [scaled_joint_trajectory_controller]: action_execution_timeout is disabled (set to 0.0)
+[ros2-1] [gazebo-5] [INFO] [1796111248.304664697] [controller_manager]: Successfully switched controllers!
+[ros2-1] [spawner-3] [INFO] [1796111248.309457800] [spawner_scaled_joint_trajectory_controller]: Configured and activated scaled_joint_trajectory_controller
+[ros2-1] [INFO] [spawner-3]: process has finished cleanly [pid 18836]
+[INFO] [ros2-3]: process started with pid [18968]
+[ros2-3] [INFO] [launch]: All log files can be found below /home/soham/.ros/log/2026-12-01-07-47-30-202360-soham-18968
+[ros2-3] [INFO] [launch]: Default logging verbosity is set to INFO
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:365] [0m[1;36mDartsim did not construct the mesh during this SDF construction [0m[1;36mstage. A physics consumer may still attach it later through [0m[1;36mAttachMeshShapeFeature.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:898] [0m[1;36mConstructSdfCollision did not create the geometry element of [0m[1;36mcollision [[0m[1;36mforearm_link_collision[0m[1;36m] at this stage. Mesh and [0m[1;36mheightmap geometry may still be attached later by the physics [0m[1;36mconsumer.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:365] [0m[1;36mDartsim did not construct the mesh during this SDF construction [0m[1;36mstage. A physics consumer may still attach it later through [0m[1;36mAttachMeshShapeFeature.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:898] [0m[1;36mConstructSdfCollision did not create the geometry element of [0m[1;36mcollision [[0m[1;36mwrist_1_link_collision[0m[1;36m] at this stage. Mesh and [0m[1;36mheightmap geometry may still be attached later by the physics [0m[1;36mconsumer.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:365] [0m[1;36mDartsim did not construct the mesh during this SDF construction [0m[1;36mstage. A physics consumer may still attach it later through [0m[1;36mAttachMeshShapeFeature.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:898] [0m[1;36mConstructSdfCollision did not create the geometry element of [0m[1;36mcollision [[0m[1;36mwrist_2_link_collision[0m[1;36m] at this stage. Mesh and [0m[1;36mheightmap geometry may still be attached later by the physics [0m[1;36mconsumer.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:365] [0m[1;36mDartsim did not construct the mesh during this SDF construction [0m[1;36mstage. A physics consumer may still attach it later through [0m[1;36mAttachMeshShapeFeature.[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SDFFeatures.cc:898] [0m[1;36mConstructSdfCollision did not create the geometry element of [0m[1;36mcollision [[0m[1;36mwrist_3_link_collision[0m[1;36m] at this stage. Mesh and [0m[1;36mheightmap geometry may still be attached later by the physics [0m[1;36mconsumer.[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/empty/scene/info[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/empty/scene/deletion[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/empty/state[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:654] [0m[1;36mExiting postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:654] [0m[1;36mExiting postupdate worker thread ([0m[1;36m1[0m[1;36m)[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:627] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m4[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:638] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:638] [0m[1;36mCreating postupdate worker thread ([0m[1;36m1[0m[1;36m)[0m[1;36m[0m
+[ros2-1] [gazebo-5] [1;36m[Dbg] [SimulationRunner.cc:638] [0m[1;36mCreating postupdate worker thread ([0m[1;36m2[0m[1;36m)[0m[1;36m[0m
+[ros2-3] WARNING:root:[33;21mCannot infer URDF from `/opt/ros/jazzy/share/ur_moveit_config`. -- using config/ur.urdf[0m
+[ros2-3] WARNING:root:[33;21mCannot infer SRDF from `/opt/ros/jazzy/share/ur_moveit_config`. -- using config/ur.srdf[0m
+[ros2-3] WARNING:root:[33;21m"File /opt/ros/jazzy/share/ur_moveit_config/config/ur.urdf doesn't exist"[0m
+[ros2-3] WARNING:root:[33;21mThe robot description will be loaded from /robot_description topic [0m
+[ros2-3] [INFO] [wait_for_robot_description-1]: process started with pid [18971]
+[ros2-3] [wait_for_robot_description-1] [INFO] [1796111251.518865775] [wait_for_robot_description]: Waiting for message on /robot_description.
+[ros2-3] [wait_for_robot_description-1] [INFO] [1796111251.521319062] [wait_for_robot_description]: Received message on /robot_description. Shutting down.
+[ros2-3] [INFO] [wait_for_robot_description-1]: process has finished cleanly [pid 18971]
+[ros2-3] [INFO] [move_group-2]: process started with pid [18986]
+[ros2-3] [INFO] [rviz2-3]: process started with pid [18987]
+[ros2-3] [move_group-2] Error:   Semantic description is not specified for the same robot as the URDF
+[ros2-3] [move_group-2]          at line 681 in ./src/model.cpp
+[ros2-3] [move_group-2] [INFO] [1796111252.295500493] [move_group.moveit.moveit.ros.rdf_loader]: Loaded robot model in 4.62 seconds
+[ros2-3] [move_group-2] [INFO] [1796111252.296243147] [move_group.moveit.moveit.core.robot_model]: Loading robot model 'ur'...
+[ros2-3] [move_group-2] [INFO] [1796111252.296861364] [move_group.moveit.moveit.core.robot_model]: No root/virtual joint specified in SRDF. Assuming fixed joint
+[ros2-3] [move_group-2] [INFO] [1796111252.356838089] [move_group.moveit.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'ur_manipulator': 1 1 1 1 1 1
+[ros2-3] [move_group-2] [INFO] [1796111252.587507810] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[ros2-3] [move_group-2] [INFO] [1796111252.588543903] [move_group.moveit.moveit.ros.moveit_cpp]: Listening to 'joint_states' for joint states
+[ros2-3] [move_group-2] [INFO] [1796111252.593388480] [move_group.moveit.moveit.ros.current_state_monitor]: Listening to joint states on topic 'joint_states'
+[ros2-3] [move_group-2] [INFO] [1796111252.597230714] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects
+[ros2-3] [move_group-2] [INFO] [1796111252.597340409] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopping existing planning scene publisher.
+[ros2-3] [move_group-2] [INFO] [1796111252.841068049] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopped publishing maintained planning scene.
+[ros2-3] [move_group-2] [INFO] [1796111252.842673630] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[ros2-3] [move_group-2] [INFO] [1796111252.843149717] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[ros2-3] [move_group-2] [INFO] [1796111252.844562419] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/planning_scene'
+[ros2-3] [move_group-2] [INFO] [1796111252.844706141] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.
+[ros2-3] [move_group-2] [INFO] [1796111252.847321705] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'collision_object'
+[ros2-3] [move_group-2] [INFO] [1796111252.849231802] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry
+[ros2-3] [move_group-2] [WARN] [1796111252.850933399] [move_group.moveit.moveit.ros.occupancy_map_monitor]: Resolution not specified for Octomap. Assuming resolution = 0.1 instead
+[ros2-3] [move_group-2] [ERROR] [1796111252.851053912] [move_group.moveit.moveit.ros.occupancy_map_monitor]: No 3D sensor plugin(s) defined for octomap updates
+[ros2-3] [move_group-2] [INFO] [1796111252.889891223] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'CHOMP'
+[ros2-3] [move_group-2] [INFO] [1796111252.892693830] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111252.896802911] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111252.896896414] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.898259452] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.898348786] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.898588564] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.898621112] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111252.898664553] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111252.901387558] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111252.913507943] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111252.913623250] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111252.924003494] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111252.924109754] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111252.927016274] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111252.996570147] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111252.998751791] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111252.998955512] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111252.998973440] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.999362478] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.999399765] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.999457322] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111252.999476223] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111252.999520169] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111253.001408702] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111253.002432370] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111253.002551038] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111253.004369377] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111253.004443906] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111253.005729208] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111253.017933821] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[ros2-3] [move_group-2] [INFO] [1796111253.043382408] [move_group.moveit.moveit.planners.pilz.command_planner]: Available plugins: pilz_industrial_motion_planner/PlanningContextLoaderCIRC pilz_industrial_motion_planner/PlanningContextLoaderLIN pilz_industrial_motion_planner/PlanningContextLoaderPTP 
+[ros2-3] [move_group-2] [INFO] [1796111253.043504244] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderCIRC
+[ros2-3] [move_group-2] [INFO] [1796111253.049603724] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [CIRC]
+[ros2-3] [move_group-2] [INFO] [1796111253.049709543] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderLIN
+[ros2-3] [move_group-2] [INFO] [1796111253.053247619] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [LIN]
+[ros2-3] [move_group-2] [INFO] [1796111253.053371421] [move_group.moveit.moveit.planners.pilz.command_planner]: About to load: pilz_industrial_motion_planner/PlanningContextLoaderPTP
+[ros2-3] [move_group-2] [INFO] [1796111253.056773997] [move_group.moveit.moveit.planners.pilz.command_planner]: Registered Algorithm [PTP]
+[ros2-3] [move_group-2] [INFO] [1796111253.056862825] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'Pilz Industrial Motion Planner'
+[ros2-3] [move_group-2] [INFO] [1796111253.059770630] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111253.059999341] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111253.060016965] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.060620296] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.060663479] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.060735951] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.060768646] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111253.060825450] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111253.063847536] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111253.066935484] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111253.067026691] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111253.068475545] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111253.084197818] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'STOMP'
+[ros2-3] [move_group-2] [INFO] [1796111253.087414664] [move_group]: Try loading adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111253.087665555] [move_group]: Loaded adapter 'default_planning_request_adapters/ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111253.087699885] [move_group]: Try loading adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.089218956] [move_group]: Loaded adapter 'default_planning_request_adapters/ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.089272867] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.089599172] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111253.089639105] [move_group]: Try loading adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111253.089687450] [move_group]: Loaded adapter 'default_planning_request_adapters/CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111253.095083928] [move_group]: Try loading adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111253.100224300] [move_group]: Loaded adapter 'default_planning_response_adapters/AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111253.100344823] [move_group]: Try loading adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111253.103528396] [move_group]: Loaded adapter 'default_planning_response_adapters/ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111253.103642224] [move_group]: Try loading adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111253.104982577] [move_group]: Loaded adapter 'default_planning_response_adapters/DisplayMotionPath'
+[ros2-3] [move_group-2] [INFO] [1796111253.308539364] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111253.320426533] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111253.321054183] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111253.321202340] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111253.322904134] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Trajectory execution is managing controllers
+[ros2-3] [move_group-2] [INFO] [1796111253.323129116] [move_group]: MoveGroup debug mode is ON
+[ros2-3] [move_group-2] [INFO] [1796111253.426726548] [move_group.moveit.moveit.planners.pilz.move_group_sequence_action]: initialize move group sequence action
+[ros2-3] [move_group-2] [INFO] [1796111253.444618466] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[ros2-3] [move_group-2] [INFO] [1796111253.445799255] [move_group.moveit.moveit.planners.pilz.joint_limits_aggregator]: Reading limits from namespace robot_description_planning
+[ros2-3] [move_group-2] [INFO] [1796111253.451449304] [move_group.moveit.moveit.ros.move_group.executable]: 
+[ros2-3] [move_group-2] 
+[ros2-3] [move_group-2] ********************************************************
+[ros2-3] [move_group-2] * MoveGroup using: 
+[ros2-3] [move_group-2] *     - apply_planning_scene_service
+[ros2-3] [move_group-2] *     - clear_octomap_service
+[ros2-3] [move_group-2] *     - get_group_urdf
+[ros2-3] [move_group-2] *     - load_geometry_from_file
+[ros2-3] [move_group-2] *     - CartesianPathService
+[ros2-3] [move_group-2] *     - execute_trajectory_action
+[ros2-3] [move_group-2] *     - get_planning_scene_service
+[ros2-3] [move_group-2] *     - kinematics_service
+[ros2-3] [move_group-2] *     - move_action
+[ros2-3] [move_group-2] *     - motion_plan_service
+[ros2-3] [move_group-2] *     - query_planners_service
+[ros2-3] [move_group-2] *     - state_validation_service
+[ros2-3] [move_group-2] *     - save_geometry_to_file
+[ros2-3] [move_group-2] *     - SequenceAction
+[ros2-3] [move_group-2] *     - SequenceService
+[ros2-3] [move_group-2] ********************************************************
+[ros2-3] [move_group-2] 
+[ros2-3] [move_group-2] [INFO] [1796111253.451770986] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context using pipeline ompl
+[ros2-3] [move_group-2] [INFO] [1796111253.451827752] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context initialization complete
+[ros2-3] [move_group-2] [96mLoading 'move_group/ApplyPlanningSceneService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/ClearOctomapService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/GetUrdfService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/LoadGeometryFromFileService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupCartesianPathService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupExecuteTrajectoryAction'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupGetPlanningSceneService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupKinematicsService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupMoveAction'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupPlanService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupQueryPlannersService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/MoveGroupStateValidationService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'move_group/SaveGeometryToFileService'...[0m
+[ros2-3] [move_group-2] [96mLoading 'pilz_industrial_motion_planner/MoveGroupSequenceAction'...[0m
+[ros2-3] [move_group-2] [96mLoading 'pilz_industrial_motion_planner/MoveGroupSequenceService'...[0m
+[ros2-3] [move_group-2] 
+[ros2-3] [move_group-2] [92mYou can start planning now![0m
+[ros2-3] [move_group-2] 
+[ros2-3] [rviz2-3] [INFO] [1796111253.618919674] [rviz2]: Stereo is NOT SUPPORTED
+[ros2-3] [rviz2-3] [INFO] [1796111253.619145033] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[ros2-3] [rviz2-3] [INFO] [1796111253.830444886] [rviz2]: Stereo is NOT SUPPORTED
+[ros2-3] [rviz2-3] Warning: class_loader.impl: SEVERE WARNING!!! A namespace collision has occurred with plugin factory for class rviz_default_plugins::displays::InteractiveMarkerDisplay. New factory will OVERWRITE existing one. This situation occurs when libraries containing plugins are directly linked against an executable (the one running right now generating this message). Please separate plugins out into their own library or just don't link against the library and use either class_loader::ClassLoader/MultiLibraryClassLoader to open.
+[ros2-3] [rviz2-3]          at line 321 in /opt/ros/jazzy/include/class_loader/class_loader/class_loader_core.hpp
+[ros2-3] [rviz2-3] [WARN] [1796111254.201955771] [rcl.logging_rosout]: Publisher already registered for node name: 'rviz2_moveit'. If this is due to multiple nodes with the same name then all logs for the logger named 'rviz2_moveit' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[ros2-3] [rviz2-3] [ERROR] [1796111260.264565929] [rviz2_moveit.moveit.ros.motion_planning_frame]: Action server: /recognize_objects not available
+[ros2-3] [rviz2-3] [INFO] [1796111260.338515058] [rviz2_moveit.moveit.ros.motion_planning_frame]: MoveGroup namespace changed: / -> . Reloading params.
+[ros2-3] [rviz2-3] [WARN] [1796111260.449539790] [rcl.logging_rosout]: Publisher already registered for node name: 'rviz2_moveit'. If this is due to multiple nodes with the same name then all logs for the logger named 'rviz2_moveit' will go out over the existing publisher. As soon as any node with that name is destructed it will unregister the publisher, preventing any further logs for that name from being published on the rosout topic.
+[ros2-3] [rviz2-3] Error:   Semantic description is not specified for the same robot as the URDF
+[ros2-3] [rviz2-3]          at line 681 in ./src/model.cpp
+[ros2-3] [rviz2-3] [INFO] [1796111260.563202045] [rviz2_moveit.moveit.ros.rdf_loader]: Loaded robot model in 0.079 seconds
+[ros2-3] [rviz2-3] [INFO] [1796111260.563298827] [rviz2_moveit.moveit.core.robot_model]: Loading robot model 'ur'...
+[ros2-3] [rviz2-3] [INFO] [1796111260.563328299] [rviz2_moveit.moveit.core.robot_model]: No root/virtual joint specified in SRDF. Assuming fixed joint
+[ros2-3] [rviz2-3] [INFO] [1796111260.600793234] [rviz2_moveit.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'ur_manipulator': 1 1 1 1 1 1
+[ros2-3] [rviz2-3] [INFO] [1796111261.223162811] [rviz2_moveit.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[ros2-3] [rviz2-3] [INFO] [1796111261.225701486] [rviz2_moveit.moveit.ros.planning_scene_monitor]: Listening to '/monitored_planning_scene'
+[ros2-3] [rviz2-3] [INFO] [1796111262.005448366] [interactive_marker_display_109379609183200]: Connected on namespace: /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic
+[ros2-3] [rviz2-3] [INFO] [1796111262.029941335] [rviz2_moveit.moveit.ros.motion_planning_frame]: group ur_manipulator
+[ros2-3] [rviz2-3] [INFO] [1796111262.029988193] [rviz2_moveit.moveit.ros.motion_planning_frame]: Constructing new MoveGroup connection for group 'ur_manipulator' in namespace ''
+[ros2-3] [rviz2-3] [INFO] [1796111262.102152401] [rviz2_moveit.moveit.ros.move_group_interface]: Ready to take commands for planning group ur_manipulator.
+[ros2-3] [rviz2-3] [INFO] [1796111262.455082952] [interactive_marker_display_109379609183200]: Sending request for interactive markers
+[ros2-3] [rviz2-3] [INFO] [1796111262.599303727] [interactive_marker_display_109379609183200]: Service response received for initialization
+[INFO] [python3-4]: process started with pid [19084]
+[python3-4] added 17 objects: True
+[INFO] [python3-4]: process has finished cleanly [pid 19084]
+[ros2-3] [move_group-2] [INFO] [1796111287.999393118] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111288.001534656] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111288.002990591] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111288.003410800] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111288.003511118] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111288.003607192] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111288.003810409] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111288.016867684] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111288.019439926] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111288.054342052] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111288.059753336] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111288.061514523] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111288.061902550] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111288.200530272] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111288.201717342] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111288.201924003] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111288.203041256] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111288.205301975] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111288.205567891] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111288.205653450] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111288.206542222] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111288.210715809] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111288.210777572] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111288.209624691] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111288.210001045] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111291.225385353] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111291.263403662] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111291.264851665] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111291.265157067] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111291.270482933] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111291.271004745] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111291.280607480] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111291.282515970] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111291.284792652] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 22 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111291.296005265] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111291.296117265] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111291.296159586] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111291.296245108] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-1] [gazebo-5] [INFO] [1796111291.298346461] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111291.298422910] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111291.297123550] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111291.297234558] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111291.297299003] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111291.297772029] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111291.303893111] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111291.303940997] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111294.772433865] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111294.774231755] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111294.777805769] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111294.778173236] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111294.785103283] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111294.785397642] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111294.797452753] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111294.797548772] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111294.800872338] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 34 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111294.807351487] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111294.807465921] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111294.807518747] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111294.807637782] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111294.809173790] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111294.809343034] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111294.809555333] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111294.809798629] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111294.811983344] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111294.812019557] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111294.810934530] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111294.811083441] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111295.548571877] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111295.562381443] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111295.565470781] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111295.566214545] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111295.653055843] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111295.653426274] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111295.653549350] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111295.653606457] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111295.653621326] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111295.653653654] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111295.653714884] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111295.655123429] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111295.655432244] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111295.695476580] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111295.701100783] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111295.702911132] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111295.705060934] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111295.723372087] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111295.723488541] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111295.723536326] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111295.723676705] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111295.726004945] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111295.726109607] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111295.726607127] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111295.726795630] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111295.728940817] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111295.728995719] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111295.728328667] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111295.728430859] [scaled_joint_trajectory_controller]: Accepted new action goal
+[python3-2] [INFO] [1796111296.029010488] [fake_camera]: blue_cylinder left the tote; 4 items remain
+[ros2-1] [gazebo-5] [INFO] [1796111298.400164041] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111298.430164253] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111298.431888042] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111298.433128751] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111298.436238599] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111298.436508170] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111298.442536056] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111298.442768148] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111298.443808530] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 17 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111298.447940796] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111298.448061824] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111298.448119215] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111298.448321687] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111298.450215859] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111298.450395683] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111298.450486220] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111298.450814523] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111298.452208457] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111298.452250887] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111298.451785009] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111298.451850914] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111298.961649495] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111299.003068801] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111299.005397534] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111299.005950609] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111299.019620789] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111299.019837496] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111299.028410482] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111299.028565298] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111299.030858905] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 17 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111299.042463038] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111299.044132485] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111299.044198611] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111299.044392285] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111299.045266351] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111299.045363087] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111299.045966520] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111299.046169976] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111299.046826145] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111299.046950635] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111299.047425939] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111299.047464329] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111299.518741500] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111299.548386241] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111299.548593140] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111299.549019301] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [WARN] [1796111300.946466244] [move_group.moveit.moveit.core.planning_scene]: Tried to remove world object 'det_blue_cylinder_0', but it does not exist in this scene.
+[ros2-3] [move_group-2] [INFO] [1796111301.484586365] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111301.484742287] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111301.484904679] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111301.484977061] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111301.484994341] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111301.485043163] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111301.485112063] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111301.485922094] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111301.486107817] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111301.513735050] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111301.539337619] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111301.541004004] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111301.541308328] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111301.548522987] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111301.548680650] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111301.548736122] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111301.548912065] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111301.555078332] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111301.555230031] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111301.555309960] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111301.555550451] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111301.558698655] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111301.558830712] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111301.559938134] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111301.560053772] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111303.968651241] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111304.009670648] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111304.015270262] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111304.015597703] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111304.018069174] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111304.018332297] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111304.026376417] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111304.026480090] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111304.027480660] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 22 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111304.031307976] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111304.031579407] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.031650399] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.031783910] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111304.038499157] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111304.038740861] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.038818484] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.039159619] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111304.039907337] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111304.039978681] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111304.041080175] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111304.041117995] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111304.553998087] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111304.592832560] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111304.593840826] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111304.594222240] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111304.608235226] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111304.608467502] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111304.624540143] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111304.625719656] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111304.627936773] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 40 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111304.637889344] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111304.638012252] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.638058731] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.638251798] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111304.640371501] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111304.640525571] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.640660249] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111304.640954711] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111304.644431530] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111304.644599870] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111304.648372827] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111304.648496716] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111305.415486571] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111305.446204032] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111305.449425952] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111305.449763245] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111305.527312148] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111305.530661078] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111305.530786542] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111305.530828428] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111305.530844430] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111305.530877435] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111305.530986952] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111305.531644192] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111305.531774711] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111305.555108187] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111305.557634277] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111305.561290633] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111305.561709197] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111305.566571040] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111305.566673232] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111305.566745900] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111305.566911101] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111305.570002160] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111305.570155331] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111305.570237826] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111305.570404027] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111305.571086120] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111305.571193220] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111305.572844636] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111305.572886606] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[python3-2] [INFO] [1796111305.619111334] [fake_camera]: red_box left the tote; 3 items remain
+[ros2-1] [gazebo-5] [INFO] [1796111308.080902434] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111308.123351100] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111308.123828642] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111308.124136932] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111308.132075887] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111308.132375004] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111308.140476910] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111308.140606139] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111308.141449404] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 17 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111308.149683270] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111308.149823327] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.149976894] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.150368495] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111308.150917253] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111308.151073915] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.151148610] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.151510187] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111308.152116498] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111308.152201433] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111308.152609988] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111308.152644410] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111308.603310202] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111308.653071690] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111308.653269696] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111308.653526007] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111308.664145727] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111308.664538503] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111308.669831774] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111308.669944692] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111308.670488106] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 17 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111308.674847596] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111308.674939060] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.674982207] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.675214657] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111308.677459068] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111308.677763961] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.677854342] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111308.678151502] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111308.678980474] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111308.679166460] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111308.680210655] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111308.680287544] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111309.149204576] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111309.181330437] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111309.181551513] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111309.182306113] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [WARN] [1796111310.247266395] [move_group.moveit.moveit.core.planning_scene]: Tried to remove world object 'det_red_box_0', but it does not exist in this scene.
+[ros2-3] [move_group-2] [INFO] [1796111310.804165559] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111310.806250421] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111310.806631937] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111310.806714300] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111310.806747225] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111310.807111420] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111310.807266328] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111310.810146412] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111310.810423882] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111310.836980379] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111310.841970687] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111310.844367040] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111310.844706272] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111310.859946204] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111310.860151569] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111310.860206774] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111310.860487835] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111310.860922681] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111310.861017406] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111310.861078315] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111310.861425942] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111310.863479867] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111310.863640576] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111310.879550315] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111310.879705621] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111313.474227497] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111313.514618753] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111313.514788075] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111313.515074463] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111313.517982761] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111313.518433352] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111313.527490878] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111313.527603566] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111313.528640946] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 22 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111313.533745477] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111313.533868507] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111313.533922647] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111313.534045622] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111313.543253303] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111313.543421758] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111313.543503422] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111313.543682163] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111313.546230135] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111313.546342769] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111313.544303791] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111313.544363441] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111314.166655618] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111314.195395057] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111314.195511364] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111314.195734261] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111314.199837009] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111314.200075584] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111314.213017818] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111314.213219381] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111314.215338012] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 40 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111314.220713655] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111314.220908771] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111314.220967880] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111314.221310300] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111314.224588018] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111314.224926681] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111314.225175083] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111314.225449623] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111314.227892408] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111314.227970639] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111314.231220135] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111314.231265826] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111315.087927465] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111315.129226249] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[python3-2] [INFO] [1796111315.135384968] [fake_camera]: red_box left the tote; 2 items remain
+[ros2-3] [move_group-2] [INFO] [1796111315.143621969] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111315.143953072] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111315.246590611] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111315.248813954] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111315.248964104] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111315.249077078] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111315.249108322] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111315.249156493] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111315.249216501] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111315.249993319] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111315.250139218] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111315.279307242] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111315.282414835] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111315.284073096] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111315.284425489] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111315.288281183] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111315.288361590] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111315.288399143] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111315.288658487] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111315.289759411] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111315.289885719] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111315.289975476] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111315.290153077] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111315.290739480] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111315.290842948] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111315.291734658] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111315.291783738] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111317.778034920] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111317.791942092] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111317.792284128] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111317.792565664] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111317.796362277] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111317.796672516] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111317.802582550] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111317.802775820] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111317.803504421] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 18 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111317.807123825] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111317.807265674] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111317.807313376] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111317.807479396] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111317.809825233] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111317.810104558] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111317.810200146] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111317.810474548] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111317.810990648] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111317.811072285] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111317.811599838] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111317.811669518] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111318.275397179] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111318.312086521] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111318.314161748] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111318.314493349] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111318.321996263] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111318.322297538] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111318.327793108] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111318.327930428] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111318.328548811] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 17 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111318.332632494] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111318.332780468] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111318.332834424] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111318.332982766] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111318.333439628] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111318.333533994] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111318.333614915] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111318.333815973] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111318.335176573] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111318.335321636] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111318.336753655] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111318.337145972] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111318.772714368] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111318.786755226] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111318.790099290] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111318.790412991] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [WARN] [1796111319.551521771] [move_group.moveit.moveit.core.planning_scene]: Tried to remove world object 'det_red_box_1', but it does not exist in this scene.
+[ros2-3] [move_group-2] [INFO] [1796111321.548166785] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111321.549890299] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111321.550216478] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111321.550264979] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111321.550276964] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111321.550303708] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111321.550371046] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111321.551654388] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111321.551812409] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111321.580929247] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111321.586379704] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111321.588798894] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111321.589126527] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111321.594856519] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111321.595184427] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111321.595271750] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111321.595692409] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111321.600202883] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111321.600568971] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111321.600874158] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111321.601075868] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111321.601883804] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-3] [move_group-2] [INFO] [1796111321.602930010] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111321.602967812] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111321.601977831] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111324.441262232] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111324.452813788] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111324.453006034] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111324.453260952] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111324.456524061] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111324.456916451] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111324.464070390] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111324.464170047] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111324.465085811] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 21 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111324.469096708] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111324.469263280] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111324.469333970] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111324.469627264] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111324.474116195] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111324.474269771] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111324.474358535] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111324.474604981] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111324.475156825] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111324.475221471] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111324.475718151] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111324.475798264] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111325.031643667] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111325.076146306] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111325.078744420] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111325.079092014] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111325.085225154] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111325.085611648] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111325.095802505] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111325.096026349] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111325.101490902] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 34 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111325.107113634] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111325.107269525] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111325.107325869] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111325.107442057] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111325.114462028] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111325.114643634] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111325.114733170] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111325.115333736] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-3] [move_group-2] [INFO] [1796111325.117304932] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111325.117380094] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111325.116834740] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111325.116967074] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111325.868794468] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111325.918405208] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111325.919990372] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111325.920942830] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111325.985846884] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111325.987393686] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111325.987925390] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111325.988032293] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111325.988050523] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111325.988082052] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111325.988165076] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111325.991181269] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111325.991473222] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111326.017385633] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[python3-2] [INFO] [1796111326.024725841] [fake_camera]: blue_cylinder left the tote; 1 items remain
+[ros2-3] [move_group-2] [INFO] [1796111326.024785610] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111326.028302227] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111326.028791243] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111326.040421100] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111326.040782494] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111326.040919980] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111326.041316678] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111326.045002464] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111326.045164434] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111326.045258939] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111326.045476409] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111326.046693994] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111326.046820210] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111326.047531107] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111326.047600530] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111333.575941589] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111333.610465806] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111333.610738518] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111333.610946924] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111333.621583590] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111333.621916890] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111333.635323428] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111333.639704936] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111333.642145902] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 18 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111333.649491360] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111333.649597969] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111333.649650061] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111333.649818469] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111333.651517444] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111333.651790450] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111333.651892458] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111333.652302779] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111333.653407775] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111333.653473625] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111333.657667220] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111333.657807562] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111334.126746368] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111334.154209709] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111334.155275887] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111334.155621374] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111334.164934315] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111334.165128559] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111334.178619554] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111334.178707207] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111334.179325378] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 17 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111334.186391810] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111334.186611521] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111334.186663484] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111334.186861741] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111334.187621300] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111334.187744872] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111334.187824773] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111334.188024968] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111334.189897637] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111334.189962531] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111334.191282851] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111334.191338360] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111334.736207206] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111334.741727410] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111334.743457308] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111334.746584740] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [WARN] [1796111335.398043539] [move_group.moveit.moveit.core.planning_scene]: Tried to remove world object 'det_blue_cylinder_0', but it does not exist in this scene.
+[ros2-3] [move_group-2] [INFO] [1796111335.936729916] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111335.938033919] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111335.938188834] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111335.938234375] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111335.938448019] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111335.938520222] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111335.938649351] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111335.939710478] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111335.939914255] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111335.962662489] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111335.969447822] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111335.972453040] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111335.972830060] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111335.980821203] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111335.980927040] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111335.981042619] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111335.981166980] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111335.981684002] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111335.981772107] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111335.981843246] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111335.982023171] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111335.985050984] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111335.985207420] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111335.986952367] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111335.987037318] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111340.672981733] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111340.687350220] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111340.688261965] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111340.688466405] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111340.693934280] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111340.694205063] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111340.700305199] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111340.700621924] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111340.701472908] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 21 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111340.707984178] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111340.708188058] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111340.708257863] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111340.708423351] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111340.708708730] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111340.708862105] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111340.708960541] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111340.709329741] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111340.709962751] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111340.710063044] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111340.710885157] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111340.710920479] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111341.531772847] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111341.561336455] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111341.561861493] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111341.562482186] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111341.587128559] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111341.587466301] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111341.606008579] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111341.606115395] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111341.607928164] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 40 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111341.618240709] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111341.618398199] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111341.618454957] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111341.618617813] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111341.625249752] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111341.625498772] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111341.625590443] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111341.626068867] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111341.626878195] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111341.627164220] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111341.627984667] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111341.628026624] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[python3-2] [INFO] [1796111342.428380613] [fake_camera]: red_box left the tote; 0 items remain
+[ros2-1] [gazebo-5] [INFO] [1796111342.628141062] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111342.629956176] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111342.630135106] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111342.630514639] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111342.720359705] [move_group.moveit.moveit.ros.move_group.plan_service]: Received new planning service request...
+[ros2-3] [move_group-2] [INFO] [1796111342.722096490] [move_group.moveit.moveit.ros.move_group.capability]: Using planning pipeline 'ompl'
+[ros2-3] [move_group-2] [INFO] [1796111342.722290954] [move_group]: Calling PlanningRequestAdapter 'ResolveConstraintFrames'
+[ros2-3] [move_group-2] [INFO] [1796111342.722338280] [move_group]: Calling PlanningRequestAdapter 'ValidateWorkspaceBounds'
+[ros2-3] [move_group-2] [WARN] [1796111342.722353782] [move_group.moveit.moveit.ros.validate_workspace_bounds]: It looks like the planning volume was not specified. Using default values.
+[ros2-3] [move_group-2] [INFO] [1796111342.722443686] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateBounds'
+[ros2-3] [move_group-2] [INFO] [1796111342.722597041] [move_group]: Calling PlanningRequestAdapter 'CheckStartStateCollision'
+[ros2-3] [move_group-2] [INFO] [1796111342.723792957] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'ur_manipulator' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[ros2-3] [move_group-2] [INFO] [1796111342.724027968] [move_group]: Calling Planner 'OMPL'
+[ros2-3] [move_group-2] [INFO] [1796111342.755315288] [move_group]: Calling PlanningResponseAdapter 'AddTimeOptimalParameterization'
+[ros2-3] [move_group-2] [INFO] [1796111342.767118128] [move_group]: Calling PlanningResponseAdapter 'ValidateSolution'
+[ros2-3] [move_group-2] [INFO] [1796111342.770012420] [move_group]: Calling PlanningResponseAdapter 'DisplayMotionPath'
+[ros2-3] [move_group-2] [WARN] [1796111342.770632640] [move_group.moveit.moveit.ros.planning_pipeline]: The planner plugin did not fill out the 'planner_id' field of the MotionPlanResponse. Setting it to the planner ID name of the MotionPlanRequest assuming that the planner plugin does warn you if it does not use the requested planner.
+[ros2-3] [move_group-2] [INFO] [1796111342.781831916] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111342.781984004] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111342.782043444] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111342.782236668] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111342.789301201] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111342.789558090] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111342.789723247] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111342.790085164] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111342.798079856] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111342.798173075] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111342.802130997] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111342.802189224] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111347.963959184] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111348.003898275] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111348.004446587] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111348.004978968] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111348.012330377] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111348.012664696] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111348.020120031] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111348.020243539] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111348.021670177] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 18 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111348.031465260] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111348.031732710] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.031844618] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.032079143] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111348.032640469] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111348.032725348] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.032930245] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.035209549] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111348.036569038] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111348.036743499] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111348.039440543] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111348.039549255] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111348.597770744] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111348.640459071] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111348.642189289] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111348.642554448] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [INFO] [1796111348.658653434] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Received request to compute Cartesian path
+[ros2-3] [move_group-2] [INFO] [1796111348.659042637] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Attempting to follow 1 waypoints for link 'tool0' using a step of 0.005000 m and jump threshold 0.000000 (in global reference frame)
+[ros2-3] [move_group-2] [WARN] [1796111348.663645283] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_velocity_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [WARN] [1796111348.663770187] [move_group.moveit.moveit.core.time_optimal_trajectory_generation]: Invalid max_acceleration_scaling_factor 0.000000 specified, defaulting to 1.000000 instead.
+[ros2-3] [move_group-2] [INFO] [1796111348.664571370] [move_group.moveit.moveit.ros.move_group.cartesian_path_service_capability]: Computed Cartesian path with 17 points (followed 100.000000% of requested trajectory)
+[ros2-3] [move_group-2] [INFO] [1796111348.669162177] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution request received
+[ros2-3] [move_group-2] [INFO] [1796111348.669292728] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.669347126] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.669443256] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Validating trajectory with allowed_start_tolerance 0.01
+[ros2-3] [move_group-2] [INFO] [1796111348.669939485] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Starting trajectory execution ...
+[ros2-3] [move_group-2] [INFO] [1796111348.670117427] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.670263436] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 2 controllers in list
+[ros2-3] [move_group-2] [INFO] [1796111348.670652933] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: sending trajectory to scaled_joint_trajectory_controller
+[ros2-1] [gazebo-5] [INFO] [1796111348.671276493] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2-1] [gazebo-5] [INFO] [1796111348.671408541] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2-3] [move_group-2] [INFO] [1796111348.672927620] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: scaled_joint_trajectory_controller started execution
+[ros2-3] [move_group-2] [INFO] [1796111348.672973587] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Goal request accepted!
+[ros2-1] [gazebo-5] [INFO] [1796111349.139810910] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2-3] [move_group-2] [INFO] [1796111349.173820307] [moveit.simple_controller_manager.follow_joint_trajectory_controller_handle]: Controller 'scaled_joint_trajectory_controller' successfully finished
+[ros2-3] [move_group-2] [INFO] [1796111349.177119936] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Completed trajectory execution with status SUCCEEDED ...
+[ros2-3] [move_group-2] [INFO] [1796111349.177360210] [move_group.moveit.moveit.ros.move_group.clear_octomap_service]: Execution completed: SUCCEEDED
+[ros2-3] [move_group-2] [WARN] [1796111349.680898884] [move_group.moveit.moveit.core.planning_scene]: Tried to remove world object 'det_red_box_0', but it does not exist in this scene.
+[ros2-3] [move_group-2] [WARN] [1796111471.295074626] [move_group.moveit.moveit.core.planning_scene]: Tried to remove world object 'box', but it does not exist in this scene.
